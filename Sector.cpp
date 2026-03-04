@@ -4,16 +4,17 @@ using std::cout;
 
 int main() {
     setlocale(LC_ALL, "RUSSIAN");
-    cout << "Îïåðàòîð: ||\n";
+    cout << "ÐžÐ¿ÐµÑ€Ð°Ñ‚Ð¾Ñ€: ||\n";
     cout << std::boolalpha
         << true << "\t" << true << "\t" << (true || true) << "\n"
         << false << "\t" << true << "\t" << (false || true) << "\n"
         << true << "\t" << false << "\t" << (true || false) << "\n"
         << false << "\t" << false << "\t" << (false || false) << "\n\n";
 
-    cout << "Îïåðàòîð: &&\n";
+    cout << "ÐžÐ¿ÐµÑ€Ð°Ñ‚Ð¾Ñ€: &&\n";
     cout << true << "\t" << true << "\t" << (true && true) << "\n"
         << false << "\t" << true << "\t" << (false && true) << "\n"
         << true << "\t" << false << "\t" << (true && false) << "\n"
         << false << "\t" << false << "\t" << (false && false) << "\n";
+
 }
