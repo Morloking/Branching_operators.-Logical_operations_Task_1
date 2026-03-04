@@ -16,5 +16,4 @@ int main() {
         << false << "\t" << true << "\t" << (false && true) << "\n"
         << true << "\t" << false << "\t" << (true && false) << "\n"
         << false << "\t" << false << "\t" << (false && false) << "\n";
-
 }
